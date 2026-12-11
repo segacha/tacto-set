@@ -22,42 +22,83 @@
 html{scroll-behavior:smooth}body{margin:0;background:#FAFAF8}
 a{color:#1C1A17}a:hover{color:#6E665D}
 .l-de .en,.l-en .de{display:none !important}
-.nav a{color:#6E665D;text-decoration:none;transition:color .3s}.nav a:hover{color:#1C1A17}
+html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#F1EFEA}::-webkit-scrollbar-thumb{background:#B4A792;border-radius:10px;border:2px solid #F1EFEA}::-webkit-scrollbar-thumb:hover{background:#8C8378}
+::selection{background:#D9D3C8;color:#1C1A17}
+.hdr{position:sticky;top:0;z-index:30;background:rgba(250,250,248,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);transition:background .4s,box-shadow .4s}
+.hdr.scrolled{background:rgba(250,250,248,.9);box-shadow:0 1px 0 rgba(28,26,23,.08)}
+.hdr-in{max-width:1680px;margin:0 auto;padding:0 clamp(20px,2.5vw,40px);height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.brand{justify-self:start;display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;font-weight:700;letter-spacing:.14em;color:#1C1A17}
+.brand-mark{width:18px;height:12px;background:repeating-linear-gradient(to bottom,#1C1A17 0 1.5px,transparent 1.5px 3.5px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}.brand:hover .brand-mark{transform:scaleX(.6)}
+.nav{display:flex;align-items:center;gap:4px;padding:4px;border:1px solid rgba(28,26,23,.1);border-radius:999px;background:rgba(250,250,248,.6)}
+.nav a{position:relative;display:inline-flex;align-items:baseline;gap:6px;padding:9px 16px;border-radius:999px;color:#6E665D;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;transition:color .3s,background .35s}
+.nav a .num{font-size:10px;font-weight:500;letter-spacing:0;color:#A09685;font-variant-numeric:tabular-nums;transition:color .3s}
+.nav a:hover{color:#1C1A17;background:rgba(28,26,23,.05)}
+.nav a.active{color:#FAFAF8;background:#1C1A17}.nav a.active .num{color:#B4A792}
+.hdr-r{justify-self:end;display:flex;align-items:center;gap:14px}
+.langs{display:flex;align-items:center;gap:2px;font-size:12px;font-weight:600;letter-spacing:.08em}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}.progress span{display:block;height:100%;width:100%;background:#B4A792;transform-origin:0 50%;transform:scaleX(0)}
+.menu-btn{display:none;align-items:center;gap:10px;min-height:44px;padding:0 4px 0 12px;border:0;background:none;font:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1C1A17;cursor:pointer}
+.bars{position:relative;width:22px;height:10px}.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform .4s cubic-bezier(.2,.7,.2,1),top .4s}
+.bars::before{top:0}.bars::after{top:8.5px}
+.menu-open .bars::before{top:4.25px;transform:rotate(45deg)}.menu-open .bars::after{top:4.25px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:64px 0 0;z-index:25;background:#FAFAF8;padding:24px clamp(20px,2.5vw,40px) 40px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;overflow-y:auto}
+.menu-open .mnav{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.mnav ol{list-style:none;margin:0;padding:0}
+.mnav ol a{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid rgba(28,26,23,.12);text-decoration:none;color:#1C1A17;font-size:clamp(30px,8vw,44px);font-weight:600;letter-spacing:-.02em;text-transform:uppercase;line-height:1}
+.mnav ol a .num{font-size:13px;font-weight:500;letter-spacing:0;color:#6E665D}
+.mnav-foot{display:flex;flex-direction:column;gap:6px;padding-top:32px;font-size:14px;color:#6E665D}.mnav-foot a{color:#1C1A17;text-decoration:none;padding:6px 0;align-self:flex-start;border-bottom:1px solid rgba(28,26,23,.25)}
+.hero{display:flex;flex-direction:column;height:calc(100vh - 64px);height:calc(100svh - 64px);min-height:560px;max-height:1240px;box-sizing:border-box;padding-top:clamp(14px,1.6vw,24px);margin-bottom:clamp(56px,6vw,104px)}
+.hero-img{flex:1 1 0;min-height:220px}
 .lang{background:none;border:0;margin:0;padding:12px 6px;font:inherit;letter-spacing:inherit;cursor:pointer;color:#6E665D;transition:color .3s,box-shadow .3s}
 .lang:hover{color:#1C1A17}.lang[aria-pressed="true"]{color:#1C1A17;box-shadow:inset 0 -1.5px 0 #1C1A17}
 .zoom{overflow:hidden}.zoom img{transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.045)}
 .layers{background:repeating-linear-gradient(to bottom,rgba(28,26,23,.2) 0 1px,transparent 1px 6px)}
 .lk{transition:color .3s}.lk:hover{color:#FAFAF8 !important}.cta{transition:background .4s,color .4s}.cta:hover{background:#FAFAF8 !important;color:#1C1A17 !important}
-@media (max-width:900px){.g3,.gset,.gc{grid-template-columns:minmax(0,1fr) !important}.gset>*,.g3>*,.gc>*{grid-column:auto !important}.hide-m{display:none !important}.hero-img{aspect-ratio:4/5 !important}}
+@media (max-width:900px){.g3,.gset,.gc{grid-template-columns:minmax(0,1fr) !important}.gset>*,.g3>*,.gc>*{grid-column:auto !important}.hide-m{display:none !important}.menu-btn{display:inline-flex}.hdr-in{grid-template-columns:1fr auto}.hero{height:auto;min-height:0;max-height:none}.hero-img{flex:none;height:56svh;min-height:300px}.hero .g3{padding-bottom:8px !important}}
+@media (min-width:901px){.mnav{display:none}}
 </style>
 </head>
 <body>
 <div id="root" class="l-de" style="font-family: 'Manrope', system-ui, sans-serif; color: #1C1A17; background: #FAFAF8; -webkit-font-smoothing: antialiased; min-width: 0">
 
-<header style="position: sticky; top: 0; z-index: 10; background: rgba(250,250,248,0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(28,26,23,0.08)">
-<div style="max-width: 1680px; margin: 0 auto; padding: 0 clamp(20px, 2.5vw, 40px); height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<a href="#top" style="text-decoration: none; font-size: 15px; font-weight: 700; letter-spacing: 0.14em">TACTO</a>
-<nav class="nav hide-m" aria-label="Sections" style="display: flex; gap: 32px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase">
-<a href="#projekt"><span class="de">Projektbeschreibung</span><span class="en">Project</span></a>
-<a href="#prozess"><span class="de">Prozess</span><span class="en">Process</span></a>
-<a href="#set">Tacto Set</a>
-<a href="#kontakt"><span class="de">Kontakt</span><span class="en">Contact</span></a>
+<header id="hdr" class="hdr">
+<div class="hdr-in">
+<a href="#top" class="brand" aria-label="Tacto — nach oben"><span class="brand-mark" aria-hidden="true"></span>TACTO</a>
+<nav class="nav hide-m" aria-label="Sections">
+<a href="#projekt" data-sec="projekt"><span class="num">01</span><span class="de">Projekt</span><span class="en">Project</span></a>
+<a href="#prozess" data-sec="prozess"><span class="num">02</span><span class="de">Prozess</span><span class="en">Process</span></a>
+<a href="#set" data-sec="set"><span class="num">03</span>Tacto Set</a>
+<a href="#kontakt" data-sec="kontakt"><span class="num">04</span><span class="de">Kontakt</span><span class="en">Contact</span></a>
 </nav>
-<div role="group" aria-label="Sprache / Language" style="display: flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em">
+<div class="hdr-r">
+<div class="langs" role="group" aria-label="Sprache / Language">
 <button class="lang" aria-pressed="true" data-lang="de">DE</button>
 <span aria-hidden="true" style="color: #B4A792; font-weight: 300">/</span>
 <button class="lang" aria-pressed="false" data-lang="en">EN</button>
 </div>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav"><span class="de">Menü</span><span class="en">Menu</span><span class="bars" aria-hidden="true"></span></button>
 </div>
+</div>
+<div class="progress" aria-hidden="true"><span id="prog"></span></div>
 </header>
+<div id="mnav" class="mnav" aria-label="Menü">
+<ol>
+<li><a href="#projekt"><span class="num">01</span><span class="de">Projekt</span><span class="en">Project</span></a></li>
+<li><a href="#prozess"><span class="num">02</span><span class="de">Prozess</span><span class="en">Process</span></a></li>
+<li><a href="#set"><span class="num">03</span>Tacto Set</a></li>
+<li><a href="#kontakt"><span class="num">04</span><span class="de">Kontakt</span><span class="en">Contact</span></a></li>
+</ol>
+<div class="mnav-foot"><span>Alejandra Anchundia Medina · Hochschule Niederrhein</span><a href="mailto:aleanchundia16@gmail.com">aleanchundia16@gmail.com</a><a href="https://www.instagram.com/ale.design.stuff/" target="_blank" rel="noopener">@ale.design.stuff</a></div>
+</div>
 
 <main id="top" style="max-width: 1680px; margin: 0 auto; padding: 0 clamp(20px, 2.5vw, 40px)">
 
-<section aria-label="Intro" style="padding-top: clamp(20px, 2.2vw, 36px)">
-<figure class="zoom hero-img" style="margin: 0; aspect-ratio: 1.85 / 1; background: #E4E2E3">
+<section class="hero" aria-label="Intro">
+<figure class="zoom hero-img" style="margin: 0; background: #E4E2E3">
 <img src="images/hero.webp" fetchpriority="high" width="2600" height="1404" alt="Tacto Set: Schale, Becher und Teller mit 3D-gedruckter Textur" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </figure>
-<div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 32px; padding: clamp(32px, 3.4vw, 56px) 0 clamp(80px, 9vw, 150px)">
+<div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 28px; padding: clamp(20px, 2.4vw, 40px) 0 clamp(16px, 1.8vw, 28px); flex: none">
 <h1 style="grid-column: 1 / span 2; margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Gestaltung<br>für den Tastsinn.</span><span class="en">Designing for the sense of touch.</span></h1>
 <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
 <p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.35; font-weight: 400"><span class="de">Exploration 3D-gedruckter Texturen auf Alltagskeramik.</span><span class="en">An exploration of 3D-printed textures on everyday ceramics.</span></p>
@@ -244,7 +285,7 @@ a{color:#1C1A17}a:hover{color:#6E665D}
   var buttons = document.querySelectorAll('.lang');
   var titles = { de: 'Tacto Set — Gestaltung für den Tastsinn', en: 'Tacto Set — Designing for the sense of touch' };
   function setLang(lang) {
-    root.className = 'l-' + lang;
+    root.classList.remove('l-de', 'l-en'); root.classList.add('l-' + lang);
     document.documentElement.lang = lang;
     document.title = titles[lang];
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
@@ -314,6 +355,51 @@ a{color:#1C1A17}a:hover{color:#6E665D}
   kick();
 })();
 
+
+(function () {
+  var hdr = document.getElementById('hdr'), prog = document.getElementById('prog');
+  var btn = document.getElementById('menuBtn'), root = document.getElementById('root');
+  // Header state + reading progress (like layers being printed)
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () {
+      var y = window.scrollY, max = document.documentElement.scrollHeight - window.innerHeight;
+      hdr.classList.toggle('scrolled', y > 8);
+      prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  // Active section in the nav
+  var links = {};
+  document.querySelectorAll('.nav a[data-sec]').forEach(function (a) { links[a.dataset.sec] = a; });
+  if ('IntersectionObserver' in window) {
+    var visible = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      var current = null;
+      ['projekt', 'prozess', 'set', 'kontakt'].forEach(function (id) { if (visible[id]) current = current || id; });
+      Object.keys(links).forEach(function (id) {
+        links[id].classList.toggle('active', id === current);
+        if (id === current) links[id].setAttribute('aria-current', 'true'); else links[id].removeAttribute('aria-current');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(links).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  }
+  // Mobile menu
+  function setMenu(open) {
+    root.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+  btn.addEventListener('click', function () { setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+  document.querySelectorAll('#mnav a[href^="#"]').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { setMenu(false); btn.focus(); } });
+  window.matchMedia('(min-width: 901px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
+})();
 </script>
 </body>
 </html>

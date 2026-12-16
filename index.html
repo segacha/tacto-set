@@ -115,10 +115,13 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 32px; padding: clamp(40px, 5vw, 80px) 0 clamp(64px, 7vw, 120px)">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">01 — <span class="de">Projektbeschreibung</span><span class="en">Project</span></p>
 <div style="grid-column: 2 / span 2; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
-<h2 style="margin: 0; font-size: clamp(21px, 2.4vw, 38px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Tacto ist ein Frühstücksset aus 3D-gedruckter Keramik: eine Tasse, eine Schüssel und ein Teller, deren Oberflächen man nicht nur sieht, sondern mit den Händen spürt.</span><span class="en">Tacto is a breakfast set made of 3D-printed ceramics: a cup, a bowl and a plate whose surfaces you don’t just see, but feel with your hands.</span></h2>
+<h2 style="margin: 0; font-size: clamp(21px, 2.4vw, 38px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Wie können taktile Eigenschaften, die durch 3D-Druck in Alltagskeramik erzeugt wurden, unsere haptische Wahrnehmung aktivieren?</span><span class="en">How can tactile properties created in everyday ceramics through 3D printing activate our haptic perception?</span></h2>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #1C1A17; font-weight: 500; max-width: 40em"><span class="de">Tacto ist ein Frühstücksset aus 3D-gedruckter Keramik: eine Tasse, eine Schüssel und ein Teller, deren Oberflächen man nicht nur sieht, sondern mit den Händen spürt.</span><span class="en">Tacto is a breakfast set made of 3D-printed ceramics: a cup, a bowl and a plate whose surfaces you don’t just see, but feel with your hands.</span></p>
 <div class="gc" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; font-size: 17px; line-height: 1.6; color: #3A3530">
 <p style="margin: 0"><span class="de">Beim keramischen 3D-Druck legt eine Maschine feuchten Ton Schicht für Schicht übereinander. Weil jede Bahn per Code gesteuert wird, lassen sich dabei gezielt Muster und Reliefs erzeugen, die man ertasten kann.</span><span class="en">In ceramic 3D printing, a machine lays moist clay down layer by layer. Because every path is controlled by code, patterns and reliefs can be created on purpose, surfaces you can feel.</span></p>
 <p style="margin: 0"><span class="de">Die Bachelorarbeit untersucht, wie solche Texturen unseren Tastsinn wecken und das Wohlbefinden im Alltag fördern können. Das Frühstück dient als Beispiel, weil es ein Moment ist, den wir jeden Tag erleben.</span><span class="en">The bachelor thesis explores how such textures can awaken our sense of touch and support well-being in everyday life. Breakfast serves as the example, because it is a moment we experience every day.</span></p>
+</div>
 </div>
 </div>
 </div>
@@ -205,7 +208,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <section aria-label="Interlude" style="padding-bottom: clamp(96px, 11vw, 180px)">
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; padding-bottom: clamp(28px, 3vw, 48px); align-items: end">
 <p style="margin: 0; grid-column: 1 / span 2; font-size: clamp(24px, 2.88vw, 48px); line-height: 1.04; font-weight: 500; letter-spacing: -0.025em"><span class="de">Die Textur wirkt<br>lebendig.</span><span class="en">The texture<br>feels alive.</span></p>
-<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="de">Auf dem Set wächst die Textur mit ihrem Abstand zum Zentrum des Objekts: innen ruhig und glatt, nach außen immer ausgeprägter, ohne harte Grenze. Bewege Maus oder Finger über die Fläche, das Zentrum folgt dir.</span><span class="en">On the set, the texture grows with its distance from the centre of the object: calm and smooth inside, increasingly pronounced towards the outside, with no hard edge. Move your cursor or finger across the surface, the centre follows you.</span></p>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="de">Auf dem Set läuft die Textur graduell aus: Ihre Ausprägung ändert sich mit dem Abstand zu einer gedachten Linie, ohne harte Grenze. Bewege Maus oder Finger über die Fläche, dort tritt die Textur am stärksten hervor.</span><span class="en">On the set, the texture fades out gradually: its intensity changes with the distance to an imaginary line, with no hard edge. Move your cursor or finger across the surface, the texture rises most where you are.</span></p>
 </div>
 <div style="position: relative; height: clamp(340px, 38vw, 560px); background: #5F5347; overflow: hidden; cursor: crosshair">
 <canvas id="texture" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y"></canvas>
@@ -298,8 +301,8 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
   var initial = param === 'en' || param === 'de' ? param : saved || ((navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
   setLang(initial);
 
-  // Tactile texture modelled on the printed surface: wavy print layers whose
-  // relief grows with the distance to a centre (thesis, ch. 7). The centre follows the hand.
+  // Tactile texture modelled on the printed surface: wavy print layers whose relief
+  // changes gradually with distance (thesis, ch. 6.1). It is strongest where the hand is.
   var cv = document.getElementById('texture');
   if (!cv) return;
   var ctx = cv.getContext('2d'), w = 0, h = 0, raf = 0;
@@ -327,7 +330,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
     var ease = reduce ? 1 : 0.12;
     cx += (tx - cx) * ease; cy += (ty - cy) * ease;
     var layer = 8, lambda = 30, step = 4, maxA = 2.7, TAU = Math.PI * 2;
-    var core = Math.min(w, h) * 0.07, span = Math.max(w, h) * 0.42;
+    var core = Math.min(w, h) * 0.04, span = Math.max(w, h) * 0.38;
     ctx.fillStyle = '#5F5347'; ctx.fillRect(0, 0, w, h);
     var sh = new Path2D(), base = new Path2D(), hi = new Path2D();
     for (var i = 0, y0 = -layer; y0 < h + layer * 2; i++, y0 += layer) {
@@ -335,7 +338,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
       for (var x = -step, first = true; x <= w + step; x += step) {
         var dx = x - cx, dy = y0 - cy;
         var t = (Math.sqrt(dx * dx + dy * dy) - core) / span;
-        t = t < 0 ? 0 : t > 1 ? 1 : t; t = t * t * (3 - 2 * t);
+        t = t < 0 ? 0 : t > 1 ? 1 : t; t = 1 - t * t * (3 - 2 * t);   // strongest at the pointer, fading out
         var y = y0 + maxA * t * Math.sin(x / lambda * TAU + ph);
         if (first) { sh.moveTo(x, y + 1.4); base.moveTo(x, y); hi.moveTo(x, y - 1.6); first = false; }
         else { sh.lineTo(x, y + 1.4); base.lineTo(x, y); hi.lineTo(x, y - 1.6); }

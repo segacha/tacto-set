@@ -24,6 +24,7 @@ a{color:#1C1A17}a:hover{color:#6E665D}
 .l-de .en,.l-en .de{display:none !important}
 html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#F1EFEA}::-webkit-scrollbar-thumb{background:#B4A792;border-radius:10px;border:2px solid #F1EFEA}::-webkit-scrollbar-thumb:hover{background:#8C8378}
+.pending{outline:1.5px dashed #C2410C;outline-offset:4px;background:rgba(194,65,12,.06)}/*DEV-ONLY*/
 ::selection{background:#D9D3C8;color:#1C1A17}
 .hdr{position:sticky;top:0;z-index:30;background:rgba(250,250,248,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);transition:background .4s,box-shadow .4s}
 .hdr.scrolled{background:rgba(250,250,248,.9);box-shadow:0 1px 0 rgba(28,26,23,.08)}
@@ -96,14 +97,14 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 
 <section class="hero" aria-label="Intro">
 <figure class="zoom hero-img" style="margin: 0; background: #E4E2E3">
-<img src="images/hero.webp" fetchpriority="high" width="2600" height="1404" alt="Tacto Set: Schale, Becher und Teller mit 3D-gedruckter Textur" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<img src="images/hero.webp" fetchpriority="high" width="2600" height="1404" alt="Tacto: Schüssel, Tasse und Teller mit 3D-gedruckter Textur" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </figure>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 28px; padding: clamp(20px, 2.4vw, 40px) 0 clamp(16px, 1.8vw, 28px); flex: none">
 <h1 style="grid-column: 1 / span 2; margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Gestaltung<br>für den Tastsinn.</span><span class="en">Designing for the sense of touch.</span></h1>
 <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
-<p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.35; font-weight: 400"><span class="de">Exploration 3D-gedruckter Texturen auf Alltagskeramik.</span><span class="en">An exploration of 3D-printed textures on everyday ceramics.</span></p>
+<p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.35; font-weight: 400"><span class="de">Exploration 3D-gedruckter Texturen auf Alltagskeramik</span><span class="en">Exploration of 3D-printed textures on everyday ceramics</span></p>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; font-size: 13px; line-height: 1.5; color: #6E665D">
-<p style="margin: 0"><span class="de">Bachelorarbeit von</span><span class="en">Bachelor thesis by</span><br><span style="color: #1C1A17">Alejandra Anchundia Medina</span><br>Hochschule Niederrhein, Krefeld<br><span class="de">SS 2026</span><span class="en">Summer 2026</span></p>
+<p style="margin: 0"><span class="de">Bachelorarbeit von</span><span class="en">Bachelor thesis by</span><br><span style="color: #1C1A17">Alejandra Anchundia Medina</span><br>Hochschule Niederrhein<br><span class="de">Objekt- und Produktdesign</span><span class="en">Object and Product Design</span><br><span class="de">Sommersemester 2026</span><span class="en">Summer semester 2026</span></p>
 <p style="margin: 0"><span class="de">Betreuung</span><span class="en">Supervision</span><br><span style="color: #1C1A17">Prof.in Lisa Freyschmidt</span><br><span class="de">und </span><span class="en">and </span><span style="color: #1C1A17">Kerstin Froch</span></p>
 </div>
 </div>
@@ -115,10 +116,10 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 32px; padding: clamp(40px, 5vw, 80px) 0 clamp(64px, 7vw, 120px)">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">01 — <span class="de">Projektbeschreibung</span><span class="en">Project</span></p>
 <div style="grid-column: 2 / span 2; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
-<h2 style="margin: 0; font-size: clamp(26px, 3vw, 48px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Wie kann ein taktiles Geschirr aus keramischem 3D-Druck das Wohlbefinden beim Frühstück fördern?</span><span class="en">How can tactile tableware made through ceramic 3D printing support well-being at breakfast?</span></h2>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 48px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Wie können taktile Eigenschaften, die durch 3D-Druck in Alltagskeramik erzeugt wurden, unsere haptische Wahrnehmung aktivieren?</span><span class="en">How can tactile properties created in everyday ceramics through 3D printing activate our haptic perception?</span></h2>
 <div class="gc" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; font-size: 17px; line-height: 1.6; color: #3A3530">
-<p style="margin: 0"><span class="de">Wir sehen unser Geschirr jeden Tag, aber wir fühlen es kaum bewusst. Das Projekt setzt dort an, wo der Tag beginnt: am Frühstückstisch.</span><span class="en">We look at our tableware every day, yet we rarely notice how it feels. This project starts where the day begins: at the breakfast table.</span></p>
-<p style="margin: 0"><span class="de">Programmierte Oberflächen, Schicht für Schicht aus Ton gedruckt, laden dazu ein, langsamer zu greifen, zu halten und wahrzunehmen.</span><span class="en">Programmed surfaces, printed in clay layer by layer, invite you to reach more slowly, to hold, and to pay attention.</span></p>
+<p style="margin: 0"><span class="de">In der vorliegenden Arbeit wird das Potenzial des keramischen 3D-Drucks als Gestaltungsmittel und Fertigungstechnik für den Alltag untersucht.</span><span class="en">This thesis examines the potential of ceramic 3D printing as a design tool and manufacturing technique for everyday life.</span></p>
+<p style="margin: 0"><span class="de">Das Projekt hat das Ziel, eine Reihe experimenteller Oberflächenstudien zu entwickeln und evaluieren, die das Potenzial von 3D-gedruckten Texturen für die Gestaltung von taktiler Alltagskeramik aufzeigen. Das Frühstück wurde als Anwendungsbeispiel gewählt, da es sich um eine alltägliche und wiederkehrende Situation handelt.</span><span class="en">The project aims to develop and evaluate a series of experimental surface studies that show the potential of 3D-printed textures for designing tactile everyday ceramics. Breakfast was chosen as the application, as it is an everyday, recurring situation.</span></p>
 </div>
 </div>
 </div>
@@ -127,17 +128,17 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Keramischer<br>3D-Druck</span><span class="en">Ceramic<br>3D printing</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/feld-druck.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Ton wird Strang für Strang abgelegt. Statt die Spuren des Druckers zu glätten, werden sie zur gestalteten Oberfläche.</span><span class="en">Clay is laid down strand by strand. Instead of smoothing out the printer's traces, the project turns them into a designed surface.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Die Verarbeitung von Ton zählt zu den ältesten handwerklichen Techniken. Der keramische 3D Druck verbindet diesen traditionellen Werkstoff mit der additiven Fertigung, einer vergleichsweise jungen Technologie.</span><span class="en">Working with clay is one of the oldest crafts. Ceramic 3D printing combines this traditional material with additive manufacturing, a comparatively young technology.</span></p>
 </article>
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Haptische<br>Wahrnehmung</span><span class="en">Haptic<br>perception</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #1C1A17"><img loading="lazy" decoding="async" src="images/feld-haptik.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Die Hände lesen Form, Gewicht und Struktur, noch bevor wir bewusst hinsehen. Textur lenkt Aufmerksamkeit und schafft Vertrautheit.</span><span class="en">Our hands read shape, weight and structure before we consciously look. Texture directs attention and creates familiarity.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Der Mensch liest ein Objekt nicht passiv ab, sondern handelt, um es zu verstehen. Wer haptisch gestaltet, gestaltet deshalb nicht allein eine Oberfläche, sondern die Bewegung, mit der sie erkundet wird.</span><span class="en">People do not read an object passively; they act in order to understand it. Designing for touch therefore means designing not only a surface, but the movement with which it is explored.</span></p>
 </article>
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Multisensorisches<br>Essen</span><span class="en">Multisensory<br>eating</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/feld-essen.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Geschmack entsteht nicht nur auf der Zunge. Was wir in der Hand halten, prägt, wie wir eine Mahlzeit erleben.</span><span class="en">Taste isn't only on the tongue. What we hold in our hands shapes how we experience a meal.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Entscheidend ist dabei, dass die Sinne nicht isoliert voneinander arbeiten. Kein Sinneseindruck lässt sich vollständig ausblenden, ohne die übrigen zu beeinflussen.</span><span class="en">What matters is that the senses do not work in isolation from one another. No sensory impression can be fully blocked out without affecting the others.</span></p>
 </article>
 </div>
 </section>
@@ -146,7 +147,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="layers" style="height: 31px"></div>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 24px; padding: clamp(40px, 5vw, 80px) 0 clamp(48px, 5vw, 80px); align-items: end">
 <p style="margin: 0; align-self: start; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">02 — <span class="de">Prozess</span><span class="en">Process</span></p>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="de">Vom ersten Tasttest bis zum fertigen Druck: sechs Schritte zwischen Hand, Skizze und Code.</span><span class="en">From the first touch test to the finished print: six steps between hand, sketch and code.</span></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="pending" title="Pendiente de decidir"><span class="de">Vom ersten Tasttest bis zum fertigen Druck: sechs Schritte zwischen Hand, Skizze und Code.</span><span class="en">From the first touch test to the finished print: six steps between hand, sketch and code.</span></span></p>
 <h2 style="margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Prozess</span><span class="en">Process</span></h2>
 </div>
 
@@ -157,7 +158,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">User Tests</span><span class="en">User tests</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">01</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Verschiedene Muster werden ertastet, verglichen und bewertet: Was fühlt sich angenehm an, was gibt Halt?</span><span class="en">Different patterns are touched, compared and rated: what feels pleasant, what offers grip?</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Der erste, Taktiles Frühstücken, untersucht Textur, Form und Ergonomie in einer nachgestellten Frühstückssituation.</span><span class="en">The first, Tactile Breakfast, examines texture, form and ergonomics in a recreated breakfast situation.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 16px">
 <figure class="zoom" style="margin: 0; aspect-ratio: 4 / 3; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/p-textur.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
@@ -165,7 +166,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">Textur-Auswahl</span><span class="en">Texture selection</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">02</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Aus gedruckten Probeflächen entsteht eine kleine Auswahl an Oberflächen, die gut in der Hand liegen.</span><span class="en">Printed sample tiles are narrowed down to a few surfaces that sit well in the hand.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Insgesamt entstanden mehr als 25 Texturproben, von denen acht in die Untersuchung einbezogen wurden. Aussortiert wurde nach dem Tastempfinden.</span><span class="en">More than 25 texture samples were made in total, eight of which were included in the study. Samples were sorted out by how they felt to the touch.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 16px">
 <figure class="zoom" style="margin: 0; aspect-ratio: 4 / 3; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/p-skizzen.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
@@ -173,7 +174,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">Skizzen</span><span class="en">Sketches</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">03</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Formstudien für Becher, Schale und Teller: Proportion, Griffzonen und Ausguss.</span><span class="en">Form studies for cup, bowl and plate: proportion, grip zones and spout.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Aus den Ergebnissen der Workshops ergeben sich die Voraussetzungen des Sets. Sie lassen sich in drei Gruppen fassen: praktische Funktionen, symbolische Funktionen und formale Mittel.</span><span class="en">The results of the workshops define the requirements of the set. They fall into three groups: practical functions, symbolic functions and formal means.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 16px">
 <figure class="zoom" style="margin: 0; aspect-ratio: 4 / 3; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/p-prototyping.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
@@ -181,7 +182,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">Prototyping</span><span class="en">Prototyping</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">04</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Glatte Modelle prüfen Volumen, Proportion und wie die Teile ineinanderpassen.</span><span class="en">Smooth models test volume, proportion and how the pieces nest together.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="pending" title="Pendiente de decidir"><span class="de">Die 3D-gedruckten Prototypen lieferten Erkenntnisse zu Maß und Formsprache und legten nach eine letzte Iteration die Objekte fest, die nun in den keramischen Druck zu übersetzen waren.</span><span class="en">The 3D-printed prototypes provided insights into size and form language and, after a final iteration, defined the objects that were then to be translated into ceramic printing.</span></span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 16px">
 <figure class="zoom" style="margin: 0; aspect-ratio: 4 / 3; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/p-programmierung.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
@@ -189,7 +190,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">Programmierung</span><span class="en">Programming</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">05</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Die Texturen werden parametrisch in Grasshopper entwickelt und direkt in Druckpfade übersetzt.</span><span class="en">The textures are developed parametrically in Grasshopper and translated directly into print paths.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Der G-Code für die LUTUM 5M wird vollständig innerhalb von Grasshopper generiert, um unterschiedliche Oberflächenqualitäten zu erzeugen und den Nachbearbeitungsaufwand der fertigen Objekte möglichst gering zu halten.</span><span class="en">The G-code for the LUTUM 5M is generated entirely within Grasshopper to create different surface qualities and keep the post-processing of the finished objects to a minimum.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 16px">
 <figure class="zoom" style="margin: 0; aspect-ratio: 4 / 3; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/p-iteration.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
@@ -197,15 +198,15 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <h3 style="margin: 0; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.01em"><span class="de">Iteration</span><span class="en">Iteration</span></h3>
 <span style="font-size: 13px; font-weight: 500; color: #6E665D; font-variant-numeric: tabular-nums">06</span>
 </div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Drucken, brennen, anpassen: Jede Runde verfeinert Wandstärke, Muster und Form.</span><span class="en">Print, fire, adjust: each round refines wall thickness, pattern and form.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Die Tasse entstand zuerst und lieferte die grundlegenden Erkenntnisse zum Druck komplexerer Geometrien.</span><span class="en">The cup came first and provided the fundamental insights for printing more complex geometries.</span></p>
 </li>
 </ol>
 </section>
 
 <section aria-label="Interlude" style="padding-bottom: clamp(96px, 11vw, 180px)">
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; padding-bottom: clamp(28px, 3vw, 48px); align-items: end">
-<p style="margin: 0; grid-column: 1 / span 2; font-size: clamp(30px, 3.6vw, 60px); line-height: 1.04; font-weight: 500; letter-spacing: -0.025em"><span class="de">Erst fühlen,<br>dann sehen.</span><span class="en">Feel first,<br>then look.</span></p>
-<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="de">Eine programmierte Textur, wie sie auf dem Set gedruckt ist. Fahre mit Maus oder Finger darüber: Wo du drückst, zeigt sich die glatte Glasur.</span><span class="en">A programmed texture like the one printed on the set. Move your cursor or finger across it: wherever you press, the smooth glaze shows through.</span></p>
+<p style="margin: 0; grid-column: 1 / span 2; font-size: clamp(30px, 3.6vw, 60px); line-height: 1.04; font-weight: 500; letter-spacing: -0.025em"><span class="pending" title="Pendiente de decidir"><span class="de">Erst fühlen,<br>dann sehen.</span><span class="en">Feel first,<br>then look.</span></span></p>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="pending" title="Pendiente de decidir"><span class="de">Eine programmierte Textur, wie sie auf dem Set gedruckt ist. Fahre mit Maus oder Finger darüber: Wo du drückst, zeigt sich die glatte Glasur.</span><span class="en">A programmed texture like the one printed on the set. Move your cursor or finger across it: wherever you press, the smooth glaze shows through.</span></span></p>
 </div>
 <div style="position: relative; height: clamp(340px, 38vw, 560px); background: #D9D3C8; overflow: hidden; cursor: crosshair">
 <canvas id="texture" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y"></canvas>
@@ -216,42 +217,42 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="layers" style="height: 31px"></div>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 24px; padding: clamp(40px, 5vw, 80px) 0 clamp(48px, 5vw, 80px); align-items: end">
 <p style="margin: 0; align-self: start; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">03 — Tacto Set</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="de">Drei Teile für einen ruhigen Start in den Tag. Außen eine gewebt wirkende, gedruckte Struktur für die Hände, innen eine glatte Glasur für das Essen.</span><span class="en">Three pieces for a calm start to the day. A woven-looking printed texture on the outside for the hands, a smooth glaze on the inside for the food.</span></p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="de">Die drei Objekte teilen dieselbe weiche, organische Formsprache und wurden im Dialog mit dem Verfahren entwickelt. Ihre repetitive Textur und ihre subtilen Reliefs machen sie zu einem handorientierten Entwurf.</span><span class="en">The three objects share the same soft, organic form language and were developed in dialogue with the process. Their repetitive texture and subtle reliefs make them a hand-oriented design.</span></p>
 <h2 style="margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase">Tacto Set</h2>
 </div>
 
 <div class="gset" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 30px; row-gap: 30px; align-items: end">
-<figure class="zoom" style="grid-column: span 7; margin: 0; aspect-ratio: 1.48 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-hands.webp" alt="Hände stellen Becher, Schale und Teller ineinander" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<figure class="zoom" style="grid-column: span 5; margin: 0; aspect-ratio: 1 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-cup.webp" alt="Becher mit Milchschaum und Löffel" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
+<figure class="zoom" style="grid-column: span 7; margin: 0; aspect-ratio: 1.48 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-hands.webp" alt="Hände stellen Tasse, Schüssel und Teller ineinander" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
+<figure class="zoom" style="grid-column: span 5; margin: 0; aspect-ratio: 1 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-cup.webp" alt="Tasse mit Milchschaum und Löffel" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
 </div>
 
 <ul class="g3" style="list-style: none; margin: 0; padding: clamp(40px, 4.4vw, 72px) 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 36px">
 <li style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #1C1A17; padding-top: 16px">
 <span style="font-size: 13px; color: #6E665D">01</span>
 <h3 style="margin: 0; font-size: clamp(22px, 2vw, 30px); font-weight: 600; letter-spacing: -0.015em; text-transform: uppercase"><span class="de">Teller</span><span class="en">Plate</span></h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Flach, mit leicht unregelmäßigem, texturiertem Rand, der sich gut greifen lässt.</span><span class="en">Flat, with a slightly irregular textured rim that is easy to grip.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Der Teller trägt seinen eigenen Griffbereich in einem nach oben gezogenen Rand. Er soll die Hand schon beim Anrichten einladen und dazu verleiten, den Kontakt über die Mahlzeit hinweg zu suchen.</span><span class="en">The plate carries its own grip area in a raised rim. It is meant to invite the hand while serving and encourage it to seek contact throughout the meal.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #1C1A17; padding-top: 16px">
 <span style="font-size: 13px; color: #6E665D">02</span>
-<h3 style="margin: 0; font-size: clamp(22px, 2vw, 30px); font-weight: 600; letter-spacing: -0.015em; text-transform: uppercase"><span class="de">Schale</span><span class="en">Bowl</span></h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Für Müsli, Joghurt und Obst. Die weiche, organische Form liegt in beiden Händen.</span><span class="en">For muesli, yoghurt and fruit. Its soft, organic shape rests in both hands.</span></p>
+<h3 style="margin: 0; font-size: clamp(22px, 2vw, 30px); font-weight: 600; letter-spacing: -0.015em; text-transform: uppercase"><span class="de">Schüssel</span><span class="en">Bowl</span></h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Die Schüssel ist geneigt. Die Neigung schafft der Hand Platz und eine Luftkammer dämpft die Kälte, die an die Hand gelangt. Auf der gegenüberliegenden Seite läuft die Wandung zusammen, sodass sich dort die tatsächliche Temperatur überprüfen lässt.</span><span class="en">The bowl is tilted. The tilt makes room for the hand, and an air chamber softens the cold that reaches it. On the opposite side the walls converge, so the actual temperature can be checked there.</span></p>
 </li>
 <li style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #1C1A17; padding-top: 16px">
 <span style="font-size: 13px; color: #6E665D">03</span>
-<h3 style="margin: 0; font-size: clamp(22px, 2vw, 30px); font-weight: 600; letter-spacing: -0.015em; text-transform: uppercase"><span class="de">Becher mit Ausguss</span><span class="en">Cup with spout</span></h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Für Kaffee, Tee oder Milch. Die Textur gibt den Fingern Halt.</span><span class="en">For coffee, tea or milk. The texture gives your fingers something to hold on to.</span></p>
+<h3 style="margin: 0; font-size: clamp(22px, 2vw, 30px); font-weight: 600; letter-spacing: -0.015em; text-transform: uppercase"><span class="de">Tasse</span><span class="en">Cup</span></h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530"><span class="de">Die Tasse besitzt keinen Henkel und wird daher im Gebrauch von der Hand umschlossen. Ihre doppelte Wandung läuft bis kurz unter den oberen Rand und gibt die Wärme des Getränks gemildert an die Hand weiter, sodass keine unangenehmen Temperaturextreme entstehen. Je höher die Hand greift, desto näher kommt sie der tatsächlichen Temperatur des Getränks.</span><span class="en">The cup has no handle and is therefore held enclosed by the hand. Its double wall runs to just below the rim and passes on the warmth of the drink in a softened form, so no unpleasant temperature extremes arise. The higher the hand grips, the closer it gets to the actual temperature of the drink.</span></p>
 </li>
 </ul>
 
 <div class="gset" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 30px; row-gap: 30px; align-items: end">
 <figure class="zoom" style="grid-column: span 5; margin: 0; aspect-ratio: 0.98 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-plate.webp" alt="Teller mit Bagel und Trauben" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<figure class="zoom" style="grid-column: span 7; margin: 0; aspect-ratio: 1.49 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-bowl.webp" alt="Schale mit Müsli und Joghurt" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
+<figure class="zoom" style="grid-column: span 7; margin: 0; aspect-ratio: 1.49 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/set-bowl.webp" alt="Schüssel mit Müsli und Joghurt" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
 </div>
 
 <dl class="g3" style="margin: 0; padding: clamp(40px, 4.4vw, 72px) 0 clamp(96px, 11vw, 180px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 24px; font-size: 15px; line-height: 1.5">
-<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">Material</dt><dd style="margin: 6px 0 0"><span class="de">Keramik, 3D-gedruckt</span><span class="en">Ceramic, 3D-printed</span></dd></div>
-<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D"><span class="de">Oberfläche</span><span class="en">Surface</span></dt><dd style="margin: 6px 0 0"><span class="de">Außen texturiert, innen glasiert</span><span class="en">Textured outside, glazed inside</span></dd></div>
-<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D"><span class="de">Entwurf</span><span class="en">Design</span></dt><dd style="margin: 6px 0 0"><span class="de">Parametrisch, in Grasshopper programmiert</span><span class="en">Parametric, programmed in Grasshopper</span></dd></div>
+<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D"><span class="de">Verfahren</span><span class="en">Process</span></dt><dd style="margin: 6px 0 0"><span class="de">Liquid Deposition Modeling (LDM), LUTUM 5M</span><span class="en">Liquid Deposition Modeling (LDM), LUTUM 5M</span></dd></div>
+<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D"><span class="de">Glasur</span><span class="en">Glaze</span></dt><dd style="margin: 6px 0 0"><span class="de">Transparente seidenmatte Glasur mit 20 Prozent Ultrox</span><span class="en">Transparent satin-matte glaze with 20 percent Ultrox</span></dd></div>
+<div style="border-top: 1px solid rgba(28,26,23,0.16); padding-top: 14px"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D"><span class="de">Entwurf</span><span class="en">Design</span></dt><dd style="margin: 6px 0 0"><span class="de">G-Code vollständig in Grasshopper generiert</span><span class="en">G-code generated entirely in Grasshopper</span></dd></div>
 </dl>
 </section>
 </main>
@@ -261,8 +262,8 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 40px; padding-bottom: clamp(72px, 9vw, 150px)">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B4A792">04 — <span class="de">Kontakt</span><span class="en">Contact</span></p>
 <div style="grid-column: 2 / span 2; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-size: clamp(36px, 4.6vw, 76px); line-height: 1; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Interesse am Tacto Set?</span><span class="en">Interested in the Tacto Set?</span></h2>
-<p style="margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: #D9D3C8"><span class="de">Das Set ist ein Studienprojekt und nicht im Handel erhältlich. Für Ausstellungen, Kooperationen oder Einzelanfragen freue ich mich über eine Nachricht.</span><span class="en">The set is a study project and is not for sale in shops. For exhibitions, collaborations or individual enquiries, I'd be glad to hear from you.</span></p>
+<h2 style="margin: 0; font-size: clamp(36px, 4.6vw, 76px); line-height: 1; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="pending" title="Pendiente de decidir"><span class="de">Interesse am Tacto Set?</span><span class="en">Interested in the Tacto Set?</span></span></h2>
+<p style="margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: #D9D3C8"><span class="pending" title="Pendiente de decidir"><span class="de">Das Set ist ein Studienprojekt und nicht im Handel erhältlich. Für Ausstellungen, Kooperationen oder Einzelanfragen freue ich mich über eine Nachricht.</span><span class="en">The set is a study project and is not for sale in shops. For exhibitions, collaborations or individual enquiries, I'd be glad to hear from you.</span></span></p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
 <a class="cta" href="mailto:aleanchundia16@gmail.com?subject=Tacto%20Set" style="display: inline-flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 28px; border: 1px solid #FAFAF8; color: #FAFAF8; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase"><span class="de">Anfrage senden</span><span class="en">Send an enquiry</span><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"></path></svg></a>
 <a class="lk" href="mailto:aleanchundia16@gmail.com" style="font-size: 15px; color: #D9D3C8; text-decoration: none; border-bottom: 1px solid rgba(217,211,200,0.4); padding: 12px 0 2px">aleanchundia16@gmail.com</a>
@@ -273,8 +274,8 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="layers" style="height: 25px; opacity: 0.5; filter: invert(1)"></div>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 16px; padding-top: 28px; font-size: 12px; line-height: 1.6; color: #B4A792">
 <p style="margin: 0">© 2026 Alejandra Anchundia Medina</p>
-<p style="margin: 0"><span class="de">Bachelorarbeit · Hochschule Niederrhein, Krefeld · SS 2026</span><span class="en">Bachelor thesis · Hochschule Niederrhein, Krefeld · Summer 2026</span></p>
-<p style="margin: 0"><span class="de">Betreuung: Prof.in Lisa Freyschmidt, Kerstin Froch</span><span class="en">Supervision: Prof. Lisa Freyschmidt, Kerstin Froch</span></p>
+<p style="margin: 0"><span class="de">Bachelorarbeit · Hochschule Niederrhein · Objekt- und Produktdesign · Sommersemester 2026</span><span class="en">Bachelor thesis · Hochschule Niederrhein · Object and Product Design · Summer semester 2026</span></p>
+<p style="margin: 0"><span class="de">Betreuung: Prof.in Lisa Freyschmidt und Kerstin Froch</span><span class="en">Supervision: Prof. Lisa Freyschmidt and Kerstin Froch</span></p>
 </div>
 </div>
 </section>

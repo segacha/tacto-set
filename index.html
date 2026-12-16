@@ -24,7 +24,6 @@ a{color:#1C1A17}a:hover{color:#6E665D}
 .l-de .en,.l-en .de{display:none !important}
 html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#F1EFEA}::-webkit-scrollbar-thumb{background:#B4A792;border-radius:10px;border:2px solid #F1EFEA}::-webkit-scrollbar-thumb:hover{background:#8C8378}
-.pending{outline:1.5px dashed #C2410C;outline-offset:4px;background:rgba(194,65,12,.06)}/*DEV-ONLY*/
 ::selection{background:#D9D3C8;color:#1C1A17}
 .hdr{position:sticky;top:0;z-index:30;background:rgba(250,250,248,.72);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);transition:background .4s,box-shadow .4s}
 .hdr.scrolled{background:rgba(250,250,248,.9);box-shadow:0 1px 0 rgba(28,26,23,.08)}
@@ -54,7 +53,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 .lang{background:none;border:0;margin:0;padding:12px 6px;font:inherit;letter-spacing:inherit;cursor:pointer;color:#6E665D;transition:color .3s,box-shadow .3s}
 .lang:hover{color:#1C1A17}.lang[aria-pressed="true"]{color:#1C1A17;box-shadow:inset 0 -1.5px 0 #1C1A17}
 .zoom{overflow:hidden}.zoom img{transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.045)}
-.layers{background:repeating-linear-gradient(to bottom,rgba(28,26,23,.2) 0 1px,transparent 1px 6px)}
+.layers{height:1px !important;background:rgba(28,26,23,.22)}
 .lk{transition:color .3s}.lk:hover{color:#FAFAF8 !important}.cta{transition:background .4s,color .4s}.cta:hover{background:#FAFAF8 !important;color:#1C1A17 !important}
 @media (max-width:900px){.g3,.gset,.gc{grid-template-columns:minmax(0,1fr) !important}.gset>*,.g3>*,.gc>*{grid-column:auto !important}.hide-m{display:none !important}.menu-btn{display:inline-flex}.hdr-in{grid-template-columns:1fr auto}.hero{height:auto;min-height:0;max-height:none}.hero-img{flex:none;height:56svh;min-height:300px}.hero .g3{padding-bottom:8px !important}}
 @media (min-width:901px){.mnav{display:none}}
@@ -100,7 +99,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <img src="images/hero.webp" fetchpriority="high" width="2600" height="1404" alt="Tacto: Schüssel, Tasse und Teller mit 3D-gedruckter Textur" style="width: 100%; height: 100%; object-fit: cover; display: block">
 </figure>
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 28px; padding: clamp(20px, 2.4vw, 40px) 0 clamp(16px, 1.8vw, 28px); flex: none">
-<h1 style="grid-column: 1 / span 2; margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Gestaltung<br>für den Tastsinn.</span><span class="en">Designing for the sense of touch.</span></h1>
+<h1 style="grid-column: 1 / span 2; margin: 0; font-size: clamp(32px, 4.16vw, 70px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Gestaltung<br>für den Tastsinn.</span><span class="en">Designing for the sense of touch.</span></h1>
 <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
 <p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.35; font-weight: 400"><span class="de">Exploration 3D-gedruckter Texturen auf Alltagskeramik</span><span class="en">Exploration of 3D-printed textures on everyday ceramics</span></p>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; font-size: 13px; line-height: 1.5; color: #6E665D">
@@ -116,10 +115,10 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 32px; padding: clamp(40px, 5vw, 80px) 0 clamp(64px, 7vw, 120px)">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">01 — <span class="de">Projektbeschreibung</span><span class="en">Project</span></p>
 <div style="grid-column: 2 / span 2; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
-<h2 style="margin: 0; font-size: clamp(26px, 3vw, 48px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Wie können taktile Eigenschaften, die durch 3D-Druck in Alltagskeramik erzeugt wurden, unsere haptische Wahrnehmung aktivieren?</span><span class="en">How can tactile properties created in everyday ceramics through 3D printing activate our haptic perception?</span></h2>
+<h2 style="margin: 0; font-size: clamp(21px, 2.4vw, 38px); line-height: 1.14; font-weight: 500; letter-spacing: -0.015em; text-indent: 1.6em"><span class="de">Tacto ist ein Frühstücksset aus 3D-gedruckter Keramik: eine Tasse, eine Schüssel und ein Teller, deren Oberflächen man nicht nur sieht, sondern mit den Händen spürt.</span><span class="en">Tacto is a breakfast set made of 3D-printed ceramics: a cup, a bowl and a plate whose surfaces you don’t just see, but feel with your hands.</span></h2>
 <div class="gc" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; font-size: 17px; line-height: 1.6; color: #3A3530">
-<p style="margin: 0"><span class="de">In der vorliegenden Arbeit wird das Potenzial des keramischen 3D-Drucks als Gestaltungsmittel und Fertigungstechnik für den Alltag untersucht.</span><span class="en">This thesis examines the potential of ceramic 3D printing as a design tool and manufacturing technique for everyday life.</span></p>
-<p style="margin: 0"><span class="de">Das Projekt hat das Ziel, eine Reihe experimenteller Oberflächenstudien zu entwickeln und evaluieren, die das Potenzial von 3D-gedruckten Texturen für die Gestaltung von taktiler Alltagskeramik aufzeigen. Das Frühstück wurde als Anwendungsbeispiel gewählt, da es sich um eine alltägliche und wiederkehrende Situation handelt.</span><span class="en">The project aims to develop and evaluate a series of experimental surface studies that show the potential of 3D-printed textures for designing tactile everyday ceramics. Breakfast was chosen as the application, as it is an everyday, recurring situation.</span></p>
+<p style="margin: 0"><span class="de">Beim keramischen 3D-Druck legt eine Maschine feuchten Ton Schicht für Schicht übereinander. Weil jede Bahn per Code gesteuert wird, lassen sich dabei gezielt Muster und Reliefs erzeugen, die man ertasten kann.</span><span class="en">In ceramic 3D printing, a machine lays moist clay down layer by layer. Because every path is controlled by code, patterns and reliefs can be created on purpose, surfaces you can feel.</span></p>
+<p style="margin: 0"><span class="de">Die Bachelorarbeit untersucht, wie solche Texturen unseren Tastsinn wecken und das Wohlbefinden im Alltag fördern können. Das Frühstück dient als Beispiel, weil es ein Moment ist, den wir jeden Tag erleben.</span><span class="en">The bachelor thesis explores how such textures can awaken our sense of touch and support well-being in everyday life. Breakfast serves as the example, because it is a moment we experience every day.</span></p>
 </div>
 </div>
 </div>
@@ -128,17 +127,17 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Keramischer<br>3D-Druck</span><span class="en">Ceramic<br>3D printing</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/feld-druck.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Die Verarbeitung von Ton zählt zu den ältesten handwerklichen Techniken. Der keramische 3D-Druck verbindet diesen traditionellen Werkstoff mit der additiven Fertigung, einer vergleichsweise jungen Technologie.</span><span class="en">Working with clay is one of the oldest crafts. Ceramic 3D printing combines this traditional material with additive manufacturing, a comparatively young technology.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Ton ist eines der ältesten Materialien des Handwerks. Im 3D-Druck wird er als Paste aus einer Kartusche gepresst und in dünnen Bahnen aufgebaut. Die sichtbaren Schichten werden dabei selbst zur Gestaltung.</span><span class="en">Clay is one of the oldest materials in craft. In 3D printing it is pressed from a cartridge as a paste and built up in thin paths. The visible layers become part of the design.</span></p>
 </article>
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Haptische<br>Wahrnehmung</span><span class="en">Haptic<br>perception</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #1C1A17"><img loading="lazy" decoding="async" src="images/feld-haptik.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Der Mensch liest ein Objekt nicht passiv ab, sondern handelt, um es zu verstehen. Wer haptisch gestaltet, gestaltet deshalb nicht allein eine Oberfläche, sondern die Bewegung, mit der sie erkundet wird.</span><span class="en">People do not read an object passively; they act in order to understand it. Designing for touch therefore means designing not only a surface, but the movement with which it is explored.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Wir verstehen Dinge, indem wir sie anfassen: Wir streichen über Oberflächen, umschließen Formen und spüren Gewicht und Temperatur. Ein Gegenstand kann diese Bewegungen der Hand bewusst anregen.</span><span class="en">We understand things by touching them: we run our fingers over surfaces, close our hands around shapes and feel weight and temperature. An object can deliberately invite these movements of the hand.</span></p>
 </article>
 <article style="display: flex; flex-direction: column; gap: 18px">
 <h3 style="margin: 0; font-size: clamp(18px, 1.6vw, 24px); line-height: 1.12; font-weight: 600; text-transform: uppercase; min-height: 2.24em"><span class="de">Multisensorisches<br>Essen</span><span class="en">Multisensory<br>eating</span></h3>
 <figure class="zoom" style="margin: 0; aspect-ratio: 2 / 1; background: #E4E2E3"><img loading="lazy" decoding="async" src="images/feld-essen.webp" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></figure>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Entscheidend ist dabei, dass die Sinne nicht isoliert voneinander arbeiten. Kein Sinneseindruck lässt sich vollständig ausblenden, ohne die übrigen zu beeinflussen.</span><span class="en">What matters is that the senses do not work in isolation from one another. No sensory impression can be fully blocked out without affecting the others.</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A3530; max-width: 34em"><span class="de">Geschmack entsteht nicht nur im Mund. Studien zeigen etwa, dass derselbe Joghurt aus einer schwereren Schale intensiver schmeckt. Was die Hand am Geschirr spürt, verändert also, wie wir eine Mahlzeit erleben.</span><span class="en">Taste doesn’t happen in the mouth alone. Studies show, for example, that the same yoghurt tastes more intense from a heavier bowl. What the hand feels on the tableware changes how we experience a meal.</span></p>
 </article>
 </div>
 </section>
@@ -148,7 +147,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 24px; padding: clamp(40px, 5vw, 80px) 0 clamp(48px, 5vw, 80px); align-items: end">
 <p style="margin: 0; align-self: start; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">02 — <span class="de">Prozess</span><span class="en">Process</span></p>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="de">Vom ersten Tasttest bis zum fertigen Druck: sechs Schritte zwischen Hand, Skizze und Code.</span><span class="en">From the first touch test to the finished print: six steps between hand, sketch and code.</span></p>
-<h2 style="margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Prozess</span><span class="en">Process</span></h2>
+<h2 style="margin: 0; font-size: clamp(32px, 4.16vw, 70px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Prozess</span><span class="en">Process</span></h2>
 </div>
 
 <ol class="g3" style="list-style: none; margin: 0; padding: 0 0 clamp(96px, 11vw, 180px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 64px">
@@ -205,10 +204,10 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 
 <section aria-label="Interlude" style="padding-bottom: clamp(96px, 11vw, 180px)">
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 20px; padding-bottom: clamp(28px, 3vw, 48px); align-items: end">
-<p style="margin: 0; grid-column: 1 / span 2; font-size: clamp(30px, 3.6vw, 60px); line-height: 1.04; font-weight: 500; letter-spacing: -0.025em"><span class="pending" title="Pendiente de decidir"><span class="de">Erst fühlen,<br>dann sehen.</span><span class="en">Feel first,<br>then look.</span></span></p>
-<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="pending" title="Pendiente de decidir"><span class="de">Eine programmierte Textur, wie sie auf dem Set gedruckt ist. Fahre mit Maus oder Finger darüber: Wo du drückst, zeigt sich die glatte Glasur.</span><span class="en">A programmed texture like the one printed on the set. Move your cursor or finger across it: wherever you press, the smooth glaze shows through.</span></span></p>
+<p style="margin: 0; grid-column: 1 / span 2; font-size: clamp(24px, 2.88vw, 48px); line-height: 1.04; font-weight: 500; letter-spacing: -0.025em"><span class="de">Die Textur wirkt<br>lebendig.</span><span class="en">The texture<br>feels alive.</span></p>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6E665D; max-width: 28em"><span class="de">Auf dem Set wächst die Textur mit ihrem Abstand zum Zentrum des Objekts: innen ruhig und glatt, nach außen immer ausgeprägter, ohne harte Grenze. Bewege Maus oder Finger über die Fläche, das Zentrum folgt dir.</span><span class="en">On the set, the texture grows with its distance from the centre of the object: calm and smooth inside, increasingly pronounced towards the outside, with no hard edge. Move your cursor or finger across the surface, the centre follows you.</span></p>
 </div>
-<div style="position: relative; height: clamp(340px, 38vw, 560px); background: #D9D3C8; overflow: hidden; cursor: crosshair">
+<div style="position: relative; height: clamp(340px, 38vw, 560px); background: #5F5347; overflow: hidden; cursor: crosshair">
 <canvas id="texture" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y"></canvas>
 </div>
 </section>
@@ -218,7 +217,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 24px; padding: clamp(40px, 5vw, 80px) 0 clamp(48px, 5vw, 80px); align-items: end">
 <p style="margin: 0; align-self: start; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6E665D">03 — Tacto Set</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A3530; max-width: 30em"><span class="de">Die drei Objekte teilen dieselbe weiche, organische Formsprache und wurden im Dialog mit dem Verfahren entwickelt. Ihre repetitive Textur und ihre subtilen Reliefs machen sie zu einem handorientierten Entwurf.</span><span class="en">The three objects share the same soft, organic form language and were developed in dialogue with the process. Their repetitive texture and subtle reliefs make them a hand-oriented design.</span></p>
-<h2 style="margin: 0; font-size: clamp(40px, 5.2vw, 88px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase">Tacto Set</h2>
+<h2 style="margin: 0; font-size: clamp(32px, 4.16vw, 70px); line-height: 0.94; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase">Tacto Set</h2>
 </div>
 
 <div class="gset" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 30px; row-gap: 30px; align-items: end">
@@ -262,7 +261,7 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
 <div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 40px; padding-bottom: clamp(72px, 9vw, 150px)">
 <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B4A792">04 — <span class="de">Kontakt</span><span class="en">Contact</span></p>
 <div style="grid-column: 2 / span 2; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-size: clamp(36px, 4.6vw, 76px); line-height: 1; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Interesse am Tacto Set?</span><span class="en">Interested in the Tacto Set?</span></h2>
+<h2 style="margin: 0; font-size: clamp(29px, 3.68vw, 61px); line-height: 1; font-weight: 600; letter-spacing: -0.03em; text-transform: uppercase"><span class="de">Interesse am Tacto Set?</span><span class="en">Interested in the Tacto Set?</span></h2>
 <p style="margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: #D9D3C8"><span class="de">Das Set ist ein Studienprojekt und nicht im Handel erhältlich. Für Ausstellungen, Kooperationen oder Einzelanfragen freue ich mich über eine Nachricht.</span><span class="en">The set is a study project and is not for sale in shops. For exhibitions, collaborations or individual enquiries, I'd be glad to hear from you.</span></p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px">
 <a class="cta" href="mailto:aleanchundia16@gmail.com?subject=Tacto%20Set" style="display: inline-flex; align-items: center; gap: 14px; min-height: 52px; padding: 0 28px; border: 1px solid #FAFAF8; color: #FAFAF8; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase"><span class="de">Anfrage senden</span><span class="en">Send an enquiry</span><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"></path></svg></a>
@@ -299,56 +298,54 @@ html{scrollbar-color:#B4A792 #F1EFEA;scrollbar-width:thin}
   var initial = param === 'en' || param === 'de' ? param : saved || ((navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
   setLang(initial);
 
-  // Tactile texture: woven print strands; pressing reveals the smooth glaze
+  // Tactile texture modelled on the printed surface: wavy print layers whose
+  // relief grows with the distance to a centre (thesis, ch. 7). The centre follows the hand.
   var cv = document.getElementById('texture');
   if (!cv) return;
   var ctx = cv.getContext('2d'), w = 0, h = 0, raf = 0;
-  var px = -9999, py = -9999, tx = -9999, ty = -9999, amp = 0, tamp = 0;
+  var cx = 0, cy = 0, tx = 0, ty = 0, placed = false;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function home() { tx = w * 0.5; ty = h * 0.5; }
   function resize() {
     var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
     cv.width = Math.max(1, Math.round(r.width * d)); cv.height = Math.max(1, Math.round(r.height * d));
     w = r.width; h = r.height; ctx.setTransform(d, 0, 0, d, 0, 0);
+    if (!placed) { home(); cx = tx; cy = ty; placed = true; }
   }
   function kick() { if (!raf) raf = requestAnimationFrame(function () { raf = 0; frame(); }); }
   function move(e) {
     var r = cv.getBoundingClientRect();
-    tx = e.clientX - r.left; ty = e.clientY - r.top; tamp = 1;
-    if (px < -1000) { px = tx; py = ty; }
+    tx = e.clientX - r.left; ty = e.clientY - r.top;
     kick();
   }
   cv.addEventListener('pointermove', move);
   cv.addEventListener('pointerdown', move);
-  cv.addEventListener('pointerleave', function () { tamp = 0; kick(); });
-  cv.addEventListener('pointercancel', function () { tamp = 0; kick(); });
+  cv.addEventListener('pointerleave', function () { home(); kick(); });
+  cv.addEventListener('pointercancel', function () { home(); kick(); });
   function frame() {
     if (!w) return;
-    px += (tx - px) * 0.2; py += (ty - py) * 0.2; amp += (tamp - amp) * 0.07;
-    var rowH = 10, colW = 15, R = Math.max(140, Math.min(w, h) * 0.32);
-    ctx.fillStyle = '#CFC7BA'; ctx.fillRect(0, 0, w, h);
-    var shadow = new Path2D(), base = new Path2D(), hi = new Path2D(), glaze = [];
-    for (var y = -rowH, row = 0; y < h + rowH; y += rowH, row++) {
-      var off = (row % 2) * colW / 2, dir = row % 2 ? 1 : -1;
-      for (var x = -colW + off; x < w + colW; x += colW) {
-        var dx = x - px, dy = y - py, dd = Math.sqrt(dx * dx + dy * dy);
-        var f = amp * Math.max(0, 1 - dd / R); f = f * f * (3 - 2 * f);
-        var k = (f * 7) / (dd + 1), cx = x + dx * k, cy = y + dy * k;
-        var L = 5.8 * (1 - f * 0.45), ax = L, ay = dir * L * 0.62;
-        shadow.moveTo(cx - ax + 1.3, cy - ay + 1.9); shadow.lineTo(cx + ax + 1.3, cy + ay + 1.9);
-        base.moveTo(cx - ax, cy - ay); base.lineTo(cx + ax, cy + ay);
-        hi.moveTo(cx - ax * 0.7 - 0.6, cy - ay * 0.7 - 1); hi.lineTo(cx + ax * 0.4 - 0.6, cy + ay * 0.4 - 1);
-        if (f > 0.04) glaze.push(cx, cy, ax, ay, f);
+    var ease = reduce ? 1 : 0.12;
+    cx += (tx - cx) * ease; cy += (ty - cy) * ease;
+    var layer = 8, lambda = 30, step = 4, maxA = 2.7, TAU = Math.PI * 2;
+    var core = Math.min(w, h) * 0.07, span = Math.max(w, h) * 0.42;
+    ctx.fillStyle = '#5F5347'; ctx.fillRect(0, 0, w, h);
+    var sh = new Path2D(), base = new Path2D(), hi = new Path2D();
+    for (var i = 0, y0 = -layer; y0 < h + layer * 2; i++, y0 += layer) {
+      var ph = (i % 2) * Math.PI + Math.sin(i * 1.7) * 0.35;   // neighbours in counter-phase -> almond-shaped gaps; slight irregularity like clay
+      for (var x = -step, first = true; x <= w + step; x += step) {
+        var dx = x - cx, dy = y0 - cy;
+        var t = (Math.sqrt(dx * dx + dy * dy) - core) / span;
+        t = t < 0 ? 0 : t > 1 ? 1 : t; t = t * t * (3 - 2 * t);
+        var y = y0 + maxA * t * Math.sin(x / lambda * TAU + ph);
+        if (first) { sh.moveTo(x, y + 1.4); base.moveTo(x, y); hi.moveTo(x, y - 1.6); first = false; }
+        else { sh.lineTo(x, y + 1.4); base.lineTo(x, y); hi.lineTo(x, y - 1.6); }
       }
     }
-    ctx.lineCap = 'round';
-    ctx.lineWidth = 4.4; ctx.strokeStyle = 'rgba(78,65,55,0.55)'; ctx.stroke(shadow);
-    ctx.strokeStyle = '#B4A792'; ctx.stroke(base);
-    ctx.lineWidth = 1.6; ctx.strokeStyle = 'rgba(244,240,232,0.7)'; ctx.stroke(hi);
-    ctx.lineWidth = 5;
-    for (var i = 0; i < glaze.length; i += 5) {
-      ctx.strokeStyle = 'rgba(244,242,236,' + (glaze[i + 4] * 0.92).toFixed(3) + ')';
-      ctx.beginPath(); ctx.moveTo(glaze[i] - glaze[i + 2], glaze[i + 1] - glaze[i + 3]); ctx.lineTo(glaze[i] + glaze[i + 2], glaze[i + 1] + glaze[i + 3]); ctx.stroke();
-    }
-    if (Math.abs(tx - px) > 0.3 || Math.abs(ty - py) > 0.3 || Math.abs(tamp - amp) > 0.004) kick();
+    ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    ctx.lineWidth = layer * 0.95; ctx.strokeStyle = 'rgba(84,72,60,0.85)'; ctx.stroke(sh);
+    ctx.lineWidth = layer * 0.86; ctx.strokeStyle = '#BDAF9B'; ctx.stroke(base);
+    ctx.lineWidth = layer * 0.3; ctx.strokeStyle = 'rgba(236,229,217,0.8)'; ctx.stroke(hi);
+    if (Math.abs(tx - cx) > 0.3 || Math.abs(ty - cy) > 0.3) kick();
   }
   resize();
   if (window.ResizeObserver) new ResizeObserver(function () { resize(); kick(); }).observe(cv);
